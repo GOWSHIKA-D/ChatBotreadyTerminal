@@ -37,24 +37,27 @@ project/
 ```bash
 git clone https://github.com/your-username/your-repo-name.git
 cd your-repo-name
+
 2. Install dependencies
 pip install -r requirements.txt
+
 3. Add API Key
-
 Create a .env file and add:
-
 GEMINI_API_KEY=your_api_key_here
+
 4. Run the application
 python app.py
+
 💻 How It Works
 User enters a question
 AI processes it as an event planning expert
 Response is displayed in terminal
+
 💡 Use Cases
 College event planning
 Wedding planning
 Party organization
 Corporate events
-📄 License
 
+📄 License
 This project is for educational purposes.
